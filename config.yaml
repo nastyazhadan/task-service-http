@@ -1,0 +1,29 @@
+server:
+  address: ":8080"
+  metrics_address: ":9091"
+  read_timeout: 5s
+  write_timeout: 10s
+  shutdown_timeout: 10s
+
+mysql:
+  max_open_conns: 25
+  max_idle_conns: 10
+  conn_max_lifetime: 30m
+  conn_max_idle_time: 5m
+
+redis:
+  address: "redis:6379"
+  password: ""
+  db: 0
+  task_cache_ttl: 5m
+
+jwt:
+  access_ttl: 24h
+
+rate_limit:
+  requests_per_minute: 100
+
+email:
+  timeout: 2s
+  failure_threshold: 3
+  open_timeout: 20s
